@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\controllers\\authenticationcontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\controllers\\authenticationcontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\controllers\\gymcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\controllers\\gymcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\models\\set.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\models\\set.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\controllers\\exercisecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\controllers\\exercisecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\controllers\\workoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\controllers\\workoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\models\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\models\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\models\\gymmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\models\\gymmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\models\\gymowner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\models\\gymowner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\controllers\\setcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\controllers\\setcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\controllers\\gymownercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\controllers\\gymownercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|c:\\users\\pc\\desktop\\personal project\\gym app backend\\gym app backend\\models\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{861CEB91-3F1D-4E93-B939-9146FE84B5D3}|Gym App Backend\\Gym App Backend.csproj|solutionrelative:gym app backend\\models\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Program.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Program.cs",
+              "RelativeToolTip": "Gym App Backend\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:27:38.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\Attendance.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Models\\Attendance.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\Attendance.cs",
+              "RelativeToolTip": "Gym App Backend\\Models\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:22:28.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExerciseController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\ExerciseController.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Controllers\\ExerciseController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\ExerciseController.cs",
+              "RelativeToolTip": "Gym App Backend\\Controllers\\ExerciseController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAvwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:07:46.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "Gym App Backend\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAwBUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T05:09:57.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dataContext.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\data\\dataContext.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\data\\dataContext.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\data\\dataContext.cs",
+              "RelativeToolTip": "Gym App Backend\\data\\dataContext.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T06:06:09.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthenticationControllercs.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\AuthenticationControllercs.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Controllers\\AuthenticationControllercs.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\AuthenticationControllercs.cs",
+              "RelativeToolTip": "Gym App Backend\\Controllers\\AuthenticationControllercs.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T05:23:01.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GymController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\GymController.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Controllers\\GymController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\GymController.cs",
+              "RelativeToolTip": "Gym App Backend\\Controllers\\GymController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T05:24:49.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Set.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\Set.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Models\\Set.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\Set.cs",
+              "RelativeToolTip": "Gym App Backend\\Models\\Set.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:21:37.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\User.cs",
+              "RelativeToolTip": "Gym App Backend\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:22:10.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorkoutController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\WorkoutController.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Controllers\\WorkoutController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\WorkoutController.cs",
+              "RelativeToolTip": "Gym App Backend\\Controllers\\WorkoutController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAiwEQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T17:42:21.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Exercise.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\Exercise.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Models\\Exercise.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\Exercise.cs",
+              "RelativeToolTip": "Gym App Backend\\Models\\Exercise.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T05:22:57.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GymMember.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\GymMember.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Models\\GymMember.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\GymMember.cs",
+              "RelativeToolTip": "Gym App Backend\\Models\\GymMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T05:23:19.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GymOwner.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\GymOwner.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Models\\GymOwner.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\GymOwner.cs",
+              "RelativeToolTip": "Gym App Backend\\Models\\GymOwner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:19:16.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SetController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\SetController.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Controllers\\SetController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\SetController.cs",
+              "RelativeToolTip": "Gym App Backend\\Controllers\\SetController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwEQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T19:48:45.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GymOwnerController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\GymOwnerController.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Controllers\\GymOwnerController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Controllers\\GymOwnerController.cs",
+              "RelativeToolTip": "Gym App Backend\\Controllers\\GymOwnerController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwCsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T06:01:05.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Workout.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\Workout.cs",
+              "RelativeDocumentMoniker": "Gym App Backend\\Models\\Workout.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\personal Project\\Gym App Backend\\Gym App Backend\\Models\\Workout.cs",
+              "RelativeToolTip": "Gym App Backend\\Models\\Workout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:08:06.593Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
